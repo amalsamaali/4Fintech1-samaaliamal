@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: samaaliamal/nomprenom-classe-nomprojet-frontend:1.0
+        image: samaaliamal/samaaliamal-4fintech1-gestionprojets-frontend:1.0
         ports:
         - containerPort: 80
 ---

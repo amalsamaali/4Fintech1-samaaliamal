@@ -38,7 +38,7 @@ spec:
     spec:
       containers:
       - name: spring
-        image: samaaliamal/nomprenom-classe-nomprojet-backend:1.0
+        image: samaaliamal/samaaliamal-4fintech1-gestionprojets-backend:1.0
         ports:
         - containerPort: 8080
         envFrom:
